@@ -10,7 +10,7 @@
 
 **Approach:** Post-scrobble cleanup tool. We identify problems and make it easy to navigate to Last.fm to fix them. We don't intercept scrobbles or auto-fix anything - user control over their data is paramount.
 
-**Current Status:** v0.4.2 - Public release, actively gathering community feedback.
+**Current Status:** v0.5.1 - Public release, actively gathering community feedback.
 
 **Repository:** https://github.com/scoblitz/scrobble-analyzer  
 **Live Tool:** https://scoblitz.github.io/scrobble-analyzer
@@ -131,11 +131,10 @@ Artist;Album;AlbumId;Track;Date#username
 - ✅ v0.4.0 - Initial public release
 - ✅ v0.4.1 - UI cleanup (underscore links, footer, README updates)
 - ✅ v0.4.2 - Bug fix (reserved property name collision in analysis)
+- ✅ v0.5.0 - File Persistence & Issue Dismissal
+- ✅ v0.5.1 - Track based issue counting, better dismissal rendering, various UI tweaks
 
-### Phase 1: Polish & Stability (v0.5.0)
-- [ ] Invalid header detection → friendly error with link to README
-- [ ] Hash-based file tracking for session persistence (maybe)
-- [ ] Fixed/Ignore status for issues (maybe)
+
 
 ### Phase 2: MusicBrainz Integration
 *Pending API research*
@@ -213,6 +212,8 @@ As of v0.4.2, we use JavaScript `Map()` for grouping operations. This prevents c
 
 | Version | Date | Key Changes |
 |---------|------|-------------|
-| v0.4.2 | Nov 30, 2024 | Bug fix: Map() instead of {} for grouping (reserved property collision) |
-| v0.4.1 | Nov 30, 2024 | Underscore in Last.fm links, footer with repo link, README updates |
-| v0.4.0 | Nov 28, 2024 | Initial public release with 6 detection types |
+| v0.4.2 | Nov 30, 2025 | Bug fix: Map() instead of {} for grouping (reserved property collision) |
+| v0.4.1 | Nov 30, 2025 | Underscore in Last.fm links, footer with repo link, README updates |
+| v0.4.0 | Nov 28, 2025 | Initial public release with 6 detection types |
+| v0.5.0 | Dec 10, 2025 | File Persistence |
+| v0.5.1 | Dec 30, 2025 | Track based issue counting. Added lookup buttons for variations research |
